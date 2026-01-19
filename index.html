@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Stopwatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="stopwatch-container">
+    <h1>⏱ Stopwatch</h1>
+
+    <div id="display">
+        <span id="time">00:00:00</span>
+        <span id="ms">.000</span>
+    </div>
+
+    <div class="buttons">
+        <button class="start" onclick="start()">Start</button>
+        <button class="pause" onclick="pause()">Pause</button>
+        <button class="lap" onclick="lap()">Lap</button>
+        <button class="reset" onclick="reset()">Reset</button>
+    </div>
+
+    <div class="laps">
+        <h3>Lap Times</h3>
+        <ul id="lapList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
